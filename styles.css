@@ -265,3 +265,6 @@ dt { font-size: 1em; color: var(--signal); }
   html { scroll-behavior: smooth; }
   .tracks button { transition: background-color .12s; }
 }
+.demo { margin: 0 auto 5vw; max-width: 960px; }
+.demo video { display: block; width: 100%; height: auto; background: #0c0f12; }
+.demo figcaption { font: 14px/1.45 var(--mono); color: var(--muted); padding-top: 8px; }
